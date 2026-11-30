@@ -1,60 +1,95 @@
 ---
 layout: default
 title: About
-description: Who writes this, how the analysis is done, and what gets published.
+description: Independent malware analysis, reverse engineering and detection engineering research.
 ---
 
 # About
 
-I am a senior threat analyst. I take malware apart for a living — most of it aimed
-at government and critical-sector targets — and turn what I find into detections
-that other defenders can run the same day.
+## Independent malware research
 
-This site is the public half of that work. I publish as **Cyb3r_N1nj4**.
+I am a senior threat analyst writing as **Cyb3r_N1nj4**. I take malware apart — from
+first triage through recovered payloads and decoded behaviour — and turn every finding
+into detection content defenders can deploy the same day.
 
-## How the work actually happens
+This site is where that research is published.
 
-Samples land in an isolated Windows lab I built and automate myself. A case runs the
-same way every time, and in this order:
+## Focus
 
-- **Triage first.** Hashes, packer and entropy checks, PE structure, strings and
-  capability extraction. Plenty of samples are answered here without ever being run.
-- **Static before dynamic.** I read the code before I execute it. Unpacking,
-  deobfuscation, decompilation — IDA, x64dbg, WinDbg where it earns its place.
-- **Detonation under instrumentation**, only once I know roughly what the thing does.
-  Process, registry, filesystem and network capture throughout.
-- **Memory last and hardest.** Injection and hollowing detection, carving shellcode
-  back out of a live process when the payload never touched disk.
-- **Detections out the other end.** YARA and Sigma written from artefacts I recovered,
-  not from someone else's blog post.
+<ol class="focus">
+  <li><span>01</span>Malware analysis and reverse engineering</li>
+  <li><span>02</span>Multi-stage delivery chains and payload recovery</li>
+  <li><span>03</span>Memory forensics and in-memory implants</li>
+  <li><span>04</span>Detection engineering — YARA, Sigma, hunting logic</li>
+  <li><span>05</span>Threat intelligence and ATT&CK-mapped reporting</li>
+</ol>
 
-Conclusions carry a confidence rating. If I could not prove something, the write-up
-says so rather than rounding it up into a finding.
+## Areas
 
-## What you will find here
+<div class="areas">
+  <div>
+    <h3>Malware analysis</h3>
+    <ul>
+      <li>Multi-stage delivery chains</li>
+      <li>Unpacking and payload recovery</li>
+      <li>Loaders, RATs and implants</li>
+      <li>MSC, CHM, LNK and script delivery</li>
+      <li>Android malware</li>
+    </ul>
+  </div>
+  <div>
+    <h3>Reverse engineering</h3>
+    <ul>
+      <li>Static and dynamic analysis</li>
+      <li>Obfuscation and string decoding</li>
+      <li>Shellcode and reflective loaders</li>
+      <li>Anti-analysis and sandbox checks</li>
+      <li>Syscall and API-hook evasion</li>
+    </ul>
+  </div>
+  <div>
+    <h3>DFIR</h3>
+    <ul>
+      <li>Memory forensics</li>
+      <li>Injection and hollowing detection</li>
+      <li>Persistence auditing</li>
+      <li>Network capture review</li>
+      <li>Scope assessment</li>
+    </ul>
+  </div>
+  <div>
+    <h3>Detection engineering</h3>
+    <ul>
+      <li>YARA signatures</li>
+      <li>Sigma and SIEM queries</li>
+      <li>Behavioural hunts</li>
+      <li>IOC packages</li>
+      <li>ATT&CK mapping</li>
+    </ul>
+  </div>
+</div>
 
-Full chains, not highlights: how the lure works, what each stage does, what was
-recovered, the indicators in a block you can copy, and an honest MITRE ATT&CK mapping.
-Where a hash or artefact was not recovered, that gap is stated — I do not reconstruct
-indicators to make a table look complete.
+## How a case runs
 
-## What you will not
+Samples land in an isolated Windows lab I built and automate myself. Every case runs
+the same way, in the same order:
 
-Nothing tied to a specific organisation's internal environment. If a sample was caught
-inside an estate and publishing would expose that estate, its tooling or its blind
-spots, it does not go up — however good the malware is. Detection logic from those
-cases may still be released on its own, with everything identifying stripped out.
+- **Triage first** — hashes, packer and entropy checks, PE structure, strings and
+  capability extraction. Plenty of samples are answered here without being run at all.
+- **Static before dynamic** — read the code before executing it.
+- **Detonation under instrumentation** — process, registry, filesystem and network
+  capture throughout.
+- **Memory last** — injection detection and carving payloads that never touched disk.
+- **Detections out the other end** — written from artefacts I recovered, not from
+  someone else's reporting.
 
-That line is not negotiable, and it is why some of the more interesting things I see
-will never appear on this site.
+Conclusions carry a confidence rating, and gaps are stated rather than filled in.
 
 ## Background
 
-Peer-reviewed research on machine-learning detection of fileless malware from memory,
-published in *Sensors* (MDPI) as first author and cited 66 times. MS in Computer
-Network and Security. CEH certified. Public analyses of live campaigns including
-MMC side-loading backdoors, CHM-delivered reverse shells, njRAT, XWorm and ClickFix
-intrusions.
+First-author peer-reviewed research on machine-learning detection of fileless malware
+from memory, published in *Sensors* (MDPI) and cited 66 times. MS in Computer Network
+and Security. CEH certified.
 
 ## Detection content
 
@@ -63,6 +98,12 @@ YARA rules and IOC sets live in the
 
 ## Contact
 
-Corrections, better explanations, and takedown requests from owners of compromised
-sites are all welcome — open an issue on
+Corrections, collaboration, and takedown requests from owners of compromised sites are
+welcome — open an issue on
 [the repository](https://github.com/MOsamaKhalid/threat-research/issues).
+
+## Disclaimer
+
+All analysis is performed in a controlled, isolated environment. Everything published
+here is for defensive and educational use. Indicators are defanged and no runnable
+malware is hosted on this site.
