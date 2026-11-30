@@ -8,13 +8,10 @@ description: Independent malware analysis, reverse engineering and detection eng
 
 ## Independent malware research
 
-I am a senior threat analyst writing as **Cyb3r_N1nj4**. I take malware apart — from
-first triage through recovered payloads and decoded behaviour — and turn every finding
-into detection content defenders can deploy the same day.
+Welcome to an independent research site dedicated to taking malware apart and sharing
+the technical detail with the security community. I publish as **Cyb3r_N1nj4**.
 
-This site is where that research is published.
-
-## Focus
+The primary focus of this site includes:
 
 <ol class="focus">
   <li><span>01</span>Malware analysis and reverse engineering</li>
@@ -23,6 +20,9 @@ This site is where that research is published.
   <li><span>04</span>Detection engineering — YARA, Sigma, hunting logic</li>
   <li><span>05</span>Threat intelligence and ATT&CK-mapped reporting</li>
 </ol>
+
+The goal is to publish accurate, technical and actionable research — full execution
+chains, recovered indicators, and detections that defenders can deploy the same day.
 
 ## Areas
 
@@ -69,28 +69,6 @@ This site is where that research is published.
   </div>
 </div>
 
-## How a case runs
-
-Samples land in an isolated Windows lab I built and automate myself. Every case runs
-the same way, in the same order:
-
-- **Triage first** — hashes, packer and entropy checks, PE structure, strings and
-  capability extraction. Plenty of samples are answered here without being run at all.
-- **Static before dynamic** — read the code before executing it.
-- **Detonation under instrumentation** — process, registry, filesystem and network
-  capture throughout.
-- **Memory last** — injection detection and carving payloads that never touched disk.
-- **Detections out the other end** — written from artefacts I recovered, not from
-  someone else's reporting.
-
-Conclusions carry a confidence rating, and gaps are stated rather than filled in.
-
-## Background
-
-First-author peer-reviewed research on machine-learning detection of fileless malware
-from memory, published in *Sensors* (MDPI) and cited 66 times. MS in Computer Network
-and Security. CEH certified.
-
 ## Detection content
 
 YARA rules and IOC sets live in the
@@ -98,8 +76,8 @@ YARA rules and IOC sets live in the
 
 ## Contact
 
-Corrections, collaboration, and takedown requests from owners of compromised sites are
-welcome — open an issue on
+For corrections, collaboration, responsible disclosure, or takedown requests from
+owners of compromised sites, open an issue on
 [the repository](https://github.com/MOsamaKhalid/threat-research/issues).
 
 ## Disclaimer
