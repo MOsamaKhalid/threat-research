@@ -110,3 +110,15 @@ hr{border:0;border-top:1px solid var(--line);margin:38px 0}
 .stats span{display:block;font-size:13px;color:var(--muted);margin-top:5px}
 .post ol a{text-decoration:none}
 .post ol a:hover{text-decoration:underline}
+.focus{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:8px}
+.focus li{display:flex;align-items:baseline;gap:14px;border:1px solid var(--line);
+  border-radius:10px;background:var(--panel);padding:11px 16px;color:#d6e1ea}
+.focus span{font-family:var(--mono);font-size:13px;color:var(--accent)}
+.areas{display:grid;gap:14px;margin:18px 0 0;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.areas>div{border:1px solid var(--line);border-radius:12px;
+  background:var(--panel);padding:16px 18px}
+.areas h3{margin:0 0 10px;font-size:13px;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--accent);font-family:var(--mono)}
+.areas ul{margin:0;padding-left:18px}
+.areas li{margin:5px 0;font-size:14.5px;color:var(--muted)}
